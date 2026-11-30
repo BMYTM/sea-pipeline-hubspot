@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T02:59:53Z",
+ "generated_at": "2026-11-30T23:34:08Z",
  "source": "HubSpot (seed snapshot)",
  "target_usd": 3000000,
  "fy_start": "2026-04-01",
@@ -282,12 +282,12 @@
   {
    "region": "Thailand & Others",
    "stage": "Disqualified",
-   "count": 75
+   "count": 78
   },
   {
    "region": "Thailand & Others",
    "stage": "Engaged",
-   "count": 25
+   "count": 24
   },
   {
    "region": "Thailand & Others",
@@ -297,7 +297,7 @@
   {
    "region": "Thailand & Others",
    "stage": "MQL- Qualified",
-   "count": 6
+   "count": 5
   },
   {
    "region": "Thailand & Others",
@@ -307,7 +307,7 @@
   {
    "region": "Thailand & Others",
    "stage": "New Lead",
-   "count": 3
+   "count": 4
   }
  ],
  "open_deals": [
@@ -359,7 +359,7 @@
    "amount": 513000.0,
    "close_date": "2027-03-31",
    "owner": "Jun de Dios",
-   "last_contacted": "2026-11-03",
+   "last_contacted": "2026-11-30",
    "probability": 0.4,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/515111097585"
   },
