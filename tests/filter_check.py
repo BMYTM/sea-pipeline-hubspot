@@ -2,15 +2,18 @@
 """
 """Checks every filter on the SEA portal against an independent re-computation from data/details.json."""
 import asyncio, json, re, subprocess, sys, time
-from datetime import date, timedelta
+from datetime import datetime, timedelta, timezone
 from urllib.parse import urlencode
 from playwright.async_api import async_playwright
 
 ROOT = sys.argv[1]
 D = json.load(open(ROOT + "/data/details.json"))
 D["active"] = [r for r in D["active"] if r["stage"] != "On-Hold"]  # dashboard hides on-hold deals
-TODAY = date.today().isoformat()
-plus = lambda n: (date.today() + timedelta(days=n)).isoformat()
+# The dashboard takes "today" as the UTC date (ui.js: new Date().toISOString()), so use the same clock here;
+# the machine's local timezone (e.g. Asia/Bangkok) would disagree with the page between 00:00 and 07:00.
+_TODAY_D = datetime.now(timezone.utc).date()
+TODAY = _TODAY_D.isoformat()
+plus = lambda n: (_TODAY_D + timedelta(days=n)).isoformat()
 FY = {"fy27": ("2026-04-01", "2027-04-01"), "fy26": ("2025-04-01", "2026-04-01"), "fy25": ("2024-04-01", "2025-04-01"), "fy24": ("2023-04-01", "2024-04-01")}
 COUNTRIES = ["", "Thailand", "Philippines", "Indonesia", "Malaysia", "Singapore"]
 
