@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:33:20Z",
+ "generated_at": "2026-12-02T23:33:59Z",
  "source": "HubSpot (seed snapshot)",
  "target_usd": 3000000,
  "fy_start": "2026-04-01",
@@ -106,8 +106,8 @@
    "region": "Philippines",
    "stage_id": "280510157",
    "stage": "Demo/Developing",
-   "count": 6,
-   "amount": 872460.0
+   "count": 11,
+   "amount": 1299380.0
   },
   {
    "region": "Philippines",
@@ -277,12 +277,12 @@
   {
    "region": "Philippines",
    "stage": "MQL- Qualified",
-   "count": 6
+   "count": 1
   },
   {
    "region": "Philippines",
    "stage": "New Lead",
-   "count": 5
+   "count": 6
   },
   {
    "region": "Thailand & Others",
@@ -364,7 +364,7 @@
    "amount": 513000.0,
    "close_date": "2027-03-31",
    "owner": "Jun de Dios",
-   "last_contacted": "2026-12-01",
+   "last_contacted": "2026-12-02",
    "probability": 0.4,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/515111097585"
   },
@@ -406,6 +406,19 @@
    "last_contacted": "2026-03-06",
    "probability": 0.4,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/267197143227"
+  },
+  {
+   "id": "549940610246",
+   "deal": "TP - New Deal",
+   "stage_id": "280510157",
+   "stage": "Demo/Developing",
+   "region": "Philippines",
+   "amount": 300000.0,
+   "close_date": "2027-04-30",
+   "owner": "Jun de Dios",
+   "last_contacted": "2026-11-26",
+   "probability": 0.4,
+   "url": "https://app.hubspot.com/contacts/25298601/record/0-3/549940610246"
   },
   {
    "id": "529589966018",
@@ -559,7 +572,7 @@
    "amount": 157500.0,
    "close_date": "2026-03-31",
    "owner": "Suntisuk Kulpiya",
-   "last_contacted": "2026-04-23",
+   "last_contacted": "2026-12-02",
    "probability": 0.5,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/47123630325"
   },
@@ -1045,6 +1058,19 @@
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/500196369598"
   },
   {
+   "id": "549788936435",
+   "deal": "Hausland Group - New Deal",
+   "stage_id": "280510157",
+   "stage": "Demo/Developing",
+   "region": "Philippines",
+   "amount": 46000.0,
+   "close_date": "2027-04-30",
+   "owner": "Jun de Dios",
+   "last_contacted": "2026-11-19",
+   "probability": 0.4,
+   "url": "https://app.hubspot.com/contacts/25298601/record/0-3/549788936435"
+  },
+  {
    "id": "526799803625",
    "deal": "Thai Public Broadcasting Service (Thai PBS) - New Deal",
    "stage_id": "280510157",
@@ -1149,6 +1175,19 @@
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/253765531860"
   },
   {
+   "id": "549939724490",
+   "deal": "SGV - New Deal",
+   "stage_id": "280510157",
+   "stage": "Demo/Developing",
+   "region": "Philippines",
+   "amount": 36000.0,
+   "close_date": "2027-03-31",
+   "owner": "Jun de Dios",
+   "last_contacted": "2026-12-01",
+   "probability": 0.4,
+   "url": "https://app.hubspot.com/contacts/25298601/record/0-3/549939724490"
+  },
+  {
    "id": "420946178244",
    "deal": "Apex Security",
    "stage_id": "280510160",
@@ -1212,6 +1251,19 @@
    "last_contacted": "2026-04-28",
    "probability": 0.5,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/499553621196"
+  },
+  {
+   "id": "549962466521",
+   "deal": "Fly Ace - New Deal",
+   "stage_id": "280510157",
+   "stage": "Demo/Developing",
+   "region": "Philippines",
+   "amount": 26920.0,
+   "close_date": "2027-03-31",
+   "owner": "Jun de Dios",
+   "last_contacted": "2026-12-02",
+   "probability": 0.4,
+   "url": "https://app.hubspot.com/contacts/25298601/record/0-3/549962466521"
   },
   {
    "id": "538243170500",
@@ -1383,6 +1435,19 @@
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/21821524182"
   },
   {
+   "id": "549112360122",
+   "deal": "Sta. Elena Golf - New Deal",
+   "stage_id": "280510157",
+   "stage": "Demo/Developing",
+   "region": "Philippines",
+   "amount": 18000.0,
+   "close_date": "2027-04-30",
+   "owner": "Jun de Dios",
+   "last_contacted": "2026-12-02",
+   "probability": 0.4,
+   "url": "https://app.hubspot.com/contacts/25298601/record/0-3/549112360122"
+  },
+  {
    "id": "240815360208",
    "deal": "IdeasExMachina",
    "stage_id": "280510160",
@@ -1547,7 +1612,7 @@
    "amount": 0.0,
    "close_date": "2026-06-30",
    "owner": "Suntisuk Kulpiya",
-   "last_contacted": "2026-11-27",
+   "last_contacted": "2026-12-02",
    "probability": 0.5,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/486351587557"
   },
@@ -1573,7 +1638,7 @@
    "amount": 0.0,
    "close_date": "2027-02-28",
    "owner": "Soranan Natejan",
-   "last_contacted": "2026-11-19",
+   "last_contacted": "2026-12-02",
    "probability": 0.4,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/517313274045"
   },
