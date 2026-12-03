@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T05:36:45Z",
+ "generated_at": "2026-12-03T23:33:29Z",
  "source": "HubSpot (seed snapshot)",
  "target_usd": 3000000,
  "fy_start": "2026-04-01",
@@ -277,12 +277,12 @@
   {
    "region": "Philippines",
    "stage": "MQL- Qualified",
-   "count": 1
+   "count": 2
   },
   {
    "region": "Philippines",
    "stage": "New Lead",
-   "count": 6
+   "count": 5
   },
   {
    "region": "Thailand & Others",
@@ -364,7 +364,7 @@
    "amount": 513000.0,
    "close_date": "2027-03-31",
    "owner": "Jun de Dios",
-   "last_contacted": "2026-12-02",
+   "last_contacted": "2026-12-03",
    "probability": 0.4,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/515111097585"
   },
@@ -921,9 +921,9 @@
    "stage": "Proposal Sent",
    "region": "Philippines",
    "amount": 54520.0,
-   "close_date": "2026-12-21",
+   "close_date": "2026-12-31",
    "owner": "Jun de Dios",
-   "last_contacted": "2026-11-12",
+   "last_contacted": "2026-12-03",
    "probability": 0.6,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/508099332323"
   },
@@ -1261,7 +1261,7 @@
    "amount": 26920.0,
    "close_date": "2027-03-31",
    "owner": "Jun de Dios",
-   "last_contacted": "2026-12-02",
+   "last_contacted": "2026-12-04",
    "probability": 0.4,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/549962466521"
   },
@@ -1298,7 +1298,7 @@
    "stage": "Proposal Sent",
    "region": "Philippines",
    "amount": 25050.0,
-   "close_date": "2027-01-31",
+   "close_date": "2027-02-26",
    "owner": "Jun de Dios",
    "last_contacted": "2026-02-06",
    "probability": 0.6,
@@ -1612,7 +1612,7 @@
    "amount": 0.0,
    "close_date": "2026-06-30",
    "owner": "Suntisuk Kulpiya",
-   "last_contacted": "2026-12-02",
+   "last_contacted": "2026-12-03",
    "probability": 0.5,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/486351587557"
   },
