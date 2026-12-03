@@ -45,7 +45,7 @@
       <span class="note" style="margin:0">Goes to Boonchoo Malhotra (boonchoo.malhotra@hono.ai)</span>
     </div>
     <nav class="toc" style="margin-top:14px" aria-label="Contents">
-      <a href="#refresh">Data refresh</a><a href="#dashboard">Dashboard tabs</a><a href="#deck">Weekly review PPT</a>
+      <a href="#refresh">Data refresh</a><a href="#dashboard">Dashboard tabs</a><a href="#deck">Weekly review PPT</a><a href="#monthly">Monthly review PPT</a>
       <a href="#targets">Targets</a><a href="#meetings">Meetings</a><a href="#hubspot">Keeping HubSpot clean</a>
     </nav>
   </section>
@@ -92,6 +92,20 @@
       <tr><td>Existing Client Meetings</td><td>Meetings with clients that already have a won SEA deal (onboarding, go-live, account meetings).</td></tr>
     </table>
     <a class="suggest" data-section="Weekly review PPT" href="#">Suggest a change</a>
+  </section>
+
+  <section class="card" id="monthly">
+    <h2>Monthly review PPT</h2>
+    <p>Click <b>Download monthly review (PPT)</b> on the dashboard for the monthly business review. It is separate from the weekly deck and uses the <i>Closed and expected closures</i> template: one slide for <b>SEA overall</b>, then <b>Thailand</b>, <b>Malaysia</b> and <b>Philippines</b>.</p>
+    <ul>
+      <li>One column per fiscal quarter so far (AMJ, JAS, OND, JFM; the fiscal year runs April to March), so the slide has 1 column in April–June and 4 in January–March.</li>
+      <li><b>Finished quarters</b> list closed-won deals by close date.</li>
+      <li><b>The current quarter is Expected</b>: deals already closed in it (marked <i>Closed</i> with the date) plus open deals (On-Hold left out) whose close date falls in it, at full deal value.</li>
+      <li>Values are the deal amount in USD, as on the dashboard. When a column has more accounts than fit, the last row reads <i>+ N more accounts</i> with their total; the headline figure always includes every account.</li>
+      <li>An open deal whose close date is already in an earlier quarter is not shown; a note at the bottom of the slide counts them so the close date can be fixed in HubSpot.</li>
+    </ul>
+    <p class="note">Checked by <code>tests/monthly_check.py</code>.</p>
+    <a class="suggest" data-section="Monthly review PPT" href="#">Suggest a change</a>
   </section>
 
   <section class="card" id="targets">
