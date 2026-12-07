@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T23:33:20Z",
+ "generated_at": "2026-12-07T23:33:14Z",
  "source": "HubSpot (seed snapshot)",
  "target_usd": 3000000,
  "fy_start": "2026-04-01",
@@ -1295,7 +1295,7 @@
    "amount": 25050.0,
    "close_date": "2027-02-26",
    "owner": "Jun de Dios",
-   "last_contacted": "2026-02-06",
+   "last_contacted": "2026-12-07",
    "probability": 0.6,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/351130684663"
   },
@@ -1386,7 +1386,7 @@
    "amount": 19000.0,
    "close_date": "2027-03-31",
    "owner": "Jun de Dios",
-   "last_contacted": "2026-12-01",
+   "last_contacted": "2026-12-07",
    "probability": 0.4,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/513634997475"
   },
@@ -1607,7 +1607,7 @@
    "amount": 0.0,
    "close_date": "2026-06-30",
    "owner": "Suntisuk Kulpiya",
-   "last_contacted": "2026-12-03",
+   "last_contacted": "2026-12-07",
    "probability": 0.5,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/486351587557"
   },
