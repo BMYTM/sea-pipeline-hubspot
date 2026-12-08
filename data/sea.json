@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:33:14Z",
+ "generated_at": "2026-12-08T23:33:13Z",
  "source": "HubSpot (seed snapshot)",
  "target_usd": 3000000,
  "fy_start": "2026-04-01",
@@ -85,15 +85,22 @@
    "region": "Malaysia",
    "stage_id": "280510158",
    "stage": "Proposal Sent",
-   "count": 3,
-   "amount": 934000.0
+   "count": 1,
+   "amount": 544000.0
+  },
+  {
+   "region": "Malaysia",
+   "stage_id": "280510159",
+   "stage": "Commercial/Contracting",
+   "count": 1,
+   "amount": 210000.0
   },
   {
    "region": "Malaysia",
    "stage_id": "280510160",
    "stage": "On-Hold",
-   "count": 2,
-   "amount": 110320.0
+   "count": 3,
+   "amount": 290320.0
   },
   {
    "region": "Malaysia",
@@ -141,22 +148,29 @@
    "region": "Thailand & Others",
    "stage_id": "280510157",
    "stage": "Demo/Developing",
-   "count": 7,
-   "amount": 415000.0
+   "count": 1,
+   "amount": 45000.0
   },
   {
    "region": "Thailand & Others",
    "stage_id": "280510158",
    "stage": "Proposal Sent",
-   "count": 4,
+   "count": 2,
+   "amount": 320000.0
+  },
+  {
+   "region": "Thailand & Others",
+   "stage_id": "280510159",
+   "stage": "Commercial/Contracting",
+   "count": 3,
    "amount": 300000.0
   },
   {
    "region": "Thailand & Others",
    "stage_id": "280510160",
    "stage": "On-Hold",
-   "count": 20,
-   "amount": 1672871.0
+   "count": 25,
+   "amount": 1992871.0
   },
   {
    "region": "Thailand & Others",
@@ -308,6 +322,11 @@
    "region": "Thailand & Others",
    "stage": "Marketing Nurture",
    "count": 13
+  },
+  {
+   "region": "Thailand & Others",
+   "stage": "New Lead",
+   "count": 1
   }
  ],
  "open_deals": [
@@ -359,7 +378,7 @@
    "amount": 513000.0,
    "close_date": "2027-03-31",
    "owner": "Jun de Dios",
-   "last_contacted": "2026-12-03",
+   "last_contacted": "2026-12-08",
    "probability": 0.4,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/515111097585"
   },
@@ -422,11 +441,24 @@
    "stage": "Demo/Developing",
    "region": "Malaysia",
    "amount": 300000.0,
-   "close_date": "2027-01-19",
+   "close_date": "2027-04-30",
    "owner": "Suntisuk Kulpiya",
    "last_contacted": "2026-10-28",
    "probability": 0.4,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/529589966018"
+  },
+  {
+   "id": "512054574282",
+   "deal": "SHERA Public Company Limited - New Deal",
+   "stage_id": "280510158",
+   "stage": "Proposal Sent",
+   "region": "Thailand & Others",
+   "amount": 270000.0,
+   "close_date": "2027-01-31",
+   "owner": "Suntisuk Kulpiya",
+   "last_contacted": "2026-08-11",
+   "probability": 0.6,
+   "url": "https://app.hubspot.com/contacts/25298601/record/0-3/512054574282"
   },
   {
    "id": "112816249045",
@@ -470,40 +502,40 @@
   {
    "id": "511204612323",
    "deal": "TNG",
-   "stage_id": "280510158",
-   "stage": "Proposal Sent",
+   "stage_id": "280510159",
+   "stage": "Commercial/Contracting",
    "region": "Malaysia",
    "amount": 210000.0,
    "close_date": "2027-01-29",
    "owner": "Suntisuk Kulpiya",
    "last_contacted": "2026-10-19",
-   "probability": 0.6,
+   "probability": 0.8,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/511204612323"
   },
   {
    "id": "515113098451",
    "deal": "MK Restaurant Group - New Deal",
-   "stage_id": "280510157",
-   "stage": "Demo/Developing",
+   "stage_id": "280510160",
+   "stage": "On-Hold",
    "region": "Thailand & Others",
    "amount": 200000.0,
    "close_date": "2027-01-28",
-   "owner": "Soranan Natejan",
+   "owner": "Suntisuk Kulpiya",
    "last_contacted": "2026-08-07",
-   "probability": 0.4,
+   "probability": 0.5,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/515113098451"
   },
   {
    "id": "519366681792",
    "deal": "Mega LifeSciences - New Deal",
-   "stage_id": "280510158",
-   "stage": "Proposal Sent",
+   "stage_id": "280510159",
+   "stage": "Commercial/Contracting",
    "region": "Thailand & Others",
    "amount": 200000.0,
-   "close_date": "2027-02-28",
+   "close_date": "2027-01-29",
    "owner": "Suntisuk Kulpiya",
    "last_contacted": null,
-   "probability": 0.6,
+   "probability": 0.8,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/519366681792"
   },
   {
@@ -535,14 +567,14 @@
   {
    "id": "511204612302",
    "deal": "One Doc",
-   "stage_id": "280510158",
-   "stage": "Proposal Sent",
+   "stage_id": "280510160",
+   "stage": "On-Hold",
    "region": "Malaysia",
    "amount": 180000.0,
    "close_date": "2026-12-18",
    "owner": "Suntisuk Kulpiya",
    "last_contacted": null,
-   "probability": 0.6,
+   "probability": 0.5,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/511204612302"
   },
   {
@@ -736,7 +768,7 @@
    "amount": 108000.0,
    "close_date": "2027-03-31",
    "owner": "Jun de Dios",
-   "last_contacted": "2026-11-23",
+   "last_contacted": "2026-12-08",
    "probability": 0.5,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/379729670388"
   },
@@ -977,53 +1009,53 @@
   {
    "id": "526802138353",
    "deal": "Advics Manufacturing",
-   "stage_id": "280510157",
-   "stage": "Demo/Developing",
+   "stage_id": "280510159",
+   "stage": "Commercial/Contracting",
    "region": "Thailand & Others",
    "amount": 50000.0,
    "close_date": "2027-01-31",
    "owner": "Suntisuk Kulpiya",
    "last_contacted": "2026-11-09",
-   "probability": 0.4,
+   "probability": 0.8,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/526802138353"
   },
   {
    "id": "523343584494",
    "deal": "Amcor - New Deal",
-   "stage_id": "280510157",
-   "stage": "Demo/Developing",
+   "stage_id": "280510160",
+   "stage": "On-Hold",
    "region": "Thailand & Others",
    "amount": 50000.0,
-   "close_date": "2027-04-28",
+   "close_date": "2027-05-28",
    "owner": "Suntisuk Kulpiya",
    "last_contacted": "2026-11-25",
-   "probability": 0.4,
+   "probability": 0.5,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/523343584494"
   },
   {
    "id": "535243368646",
    "deal": "AutoX - New Deal",
-   "stage_id": "280510157",
-   "stage": "Demo/Developing",
+   "stage_id": "280510159",
+   "stage": "Commercial/Contracting",
    "region": "Thailand & Others",
    "amount": 50000.0,
    "close_date": "2027-02-02",
    "owner": "Suntisuk Kulpiya",
    "last_contacted": null,
-   "probability": 0.4,
+   "probability": 0.8,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/535243368646"
   },
   {
    "id": "508879036615",
    "deal": "East-West Seed",
-   "stage_id": "280510158",
-   "stage": "Proposal Sent",
+   "stage_id": "280510160",
+   "stage": "On-Hold",
    "region": "Thailand & Others",
    "amount": 50000.0,
    "close_date": "2027-03-31",
    "owner": "Suntisuk Kulpiya",
    "last_contacted": null,
-   "probability": 0.6,
+   "probability": 0.5,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/508879036615"
   },
   {
@@ -1033,7 +1065,7 @@
    "stage": "Proposal Sent",
    "region": "Thailand & Others",
    "amount": 50000.0,
-   "close_date": "2026-12-17",
+   "close_date": "2027-04-23",
    "owner": "Suntisuk Kulpiya",
    "last_contacted": "2026-07-27",
    "probability": 0.6,
@@ -1072,7 +1104,7 @@
    "stage": "Demo/Developing",
    "region": "Thailand & Others",
    "amount": 45000.0,
-   "close_date": "2027-01-13",
+   "close_date": "2027-04-27",
    "owner": "Suntisuk Kulpiya",
    "last_contacted": "2026-10-21",
    "probability": 0.4,
@@ -1367,14 +1399,14 @@
   {
    "id": "505742381258",
    "deal": "Toyota Tsusho Nexty Electronics - New Deal",
-   "stage_id": "280510157",
-   "stage": "Demo/Developing",
+   "stage_id": "280510160",
+   "stage": "On-Hold",
    "region": "Thailand & Others",
    "amount": 20000.0,
    "close_date": "2027-03-31",
    "owner": "Suntisuk Kulpiya",
    "last_contacted": "2026-09-04",
-   "probability": 0.4,
+   "probability": 0.5,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/505742381258"
   },
   {
@@ -1399,7 +1431,7 @@
    "amount": 18600.0,
    "close_date": "2027-02-28",
    "owner": "Jun de Dios",
-   "last_contacted": "2026-11-12",
+   "last_contacted": "2026-12-08",
    "probability": 0.4,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/515193189573"
   },
@@ -1627,14 +1659,14 @@
   {
    "id": "517313274045",
    "deal": "OWNDAYS CO LTD - New Deal",
-   "stage_id": "280510157",
-   "stage": "Demo/Developing",
+   "stage_id": "280510160",
+   "stage": "On-Hold",
    "region": "Thailand & Others",
    "amount": 0.0,
    "close_date": "2027-02-28",
-   "owner": "Soranan Natejan",
+   "owner": "Suntisuk Kulpiya",
    "last_contacted": "2026-12-02",
-   "probability": 0.4,
+   "probability": 0.5,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/517313274045"
   },
   {
@@ -1701,19 +1733,6 @@
    "last_contacted": "2026-07-15",
    "probability": 0.3,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/334969359605"
-  },
-  {
-   "id": "512054574282",
-   "deal": "SHERA Public Company Limited - New Deal",
-   "stage_id": "280510158",
-   "stage": "Proposal Sent",
-   "region": "Thailand & Others",
-   "amount": 0.0,
-   "close_date": "2027-01-31",
-   "owner": "Suntisuk Kulpiya",
-   "last_contacted": "2026-08-11",
-   "probability": 0.6,
-   "url": "https://app.hubspot.com/contacts/25298601/record/0-3/512054574282"
   }
  ]
 }
