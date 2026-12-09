@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:33:13Z",
+ "generated_at": "2026-12-09T23:33:18Z",
  "source": "HubSpot (seed snapshot)",
  "target_usd": 3000000,
  "fy_start": "2026-04-01",
@@ -378,7 +378,7 @@
    "amount": 513000.0,
    "close_date": "2027-03-31",
    "owner": "Jun de Dios",
-   "last_contacted": "2026-12-08",
+   "last_contacted": "2026-12-09",
    "probability": 0.4,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/515111097585"
   },
@@ -950,7 +950,7 @@
    "amount": 54520.0,
    "close_date": "2026-12-31",
    "owner": "Jun de Dios",
-   "last_contacted": "2026-12-03",
+   "last_contacted": "2026-12-09",
    "probability": 0.6,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/508099332323"
   },
@@ -1288,7 +1288,7 @@
    "amount": 26920.0,
    "close_date": "2027-03-31",
    "owner": "Jun de Dios",
-   "last_contacted": "2026-12-04",
+   "last_contacted": "2026-12-09",
    "probability": 0.4,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/549962466521"
   },
@@ -1327,7 +1327,7 @@
    "amount": 25050.0,
    "close_date": "2027-02-26",
    "owner": "Jun de Dios",
-   "last_contacted": "2026-12-07",
+   "last_contacted": "2026-12-09",
    "probability": 0.6,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/351130684663"
   },
@@ -1418,7 +1418,7 @@
    "amount": 19000.0,
    "close_date": "2027-03-31",
    "owner": "Jun de Dios",
-   "last_contacted": "2026-12-07",
+   "last_contacted": "2026-12-09",
    "probability": 0.4,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/513634997475"
   },
@@ -1431,7 +1431,7 @@
    "amount": 18600.0,
    "close_date": "2027-02-28",
    "owner": "Jun de Dios",
-   "last_contacted": "2026-12-08",
+   "last_contacted": "2026-12-09",
    "probability": 0.4,
    "url": "https://app.hubspot.com/contacts/25298601/record/0-3/515193189573"
   },
